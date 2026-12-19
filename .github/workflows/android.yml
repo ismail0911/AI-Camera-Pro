@@ -17,9 +17,11 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          accept-android-sdk-licenses: true
+          log-accepted-android-sdk-licenses: false
 
       - name: Install Android platform and build tools
         run: |
